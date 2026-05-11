@@ -1,0 +1,42 @@
+# ========================
+# SmartMed Nexus - .gitignore
+# ========================
+
+# Documentos internos del PM
+docs/
+.kiro/
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+db.sqlite3
+*.log
+media/
+
+# Node / Vue
+node_modules/
+dist/
+.output/
+.nuxt/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker (no usamos pero por si acaso)
+docker-compose.override.yml
